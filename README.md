@@ -1,3 +1,5 @@
+[한국어 버전](./README.ko.md)
+
 # ElevenLabs Realtime Transcriptions for your live events
 
 Real-time captioning platform with on-device translation. Built with ElevenLabs Scribe and Supabase.
